@@ -30,6 +30,15 @@ steps:
     test:
       - |
         fhs-validator /rootfs
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/squashfs-tools.spdx.json
+      name: squashfs-tools
+      version: "{{ .squashfs_tools_version }}"
+      cpes:
+        - cpe:2.3:a:squashfs-tools_project:squashfs-tools:{{ .squashfs_tools_version }}:*:*:*:*:*:*:*
+        - cpe:2.3:a:squashfs_project:squashfs-tools:{{ .squashfs_tools_version }}:*:*:*:*:*:*:*
+      licenses:
+        - GPL-2.0-or-later
 finalize:
   - from: /rootfs
     to: /

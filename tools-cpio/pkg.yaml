@@ -33,6 +33,14 @@ steps:
     test:
       - |
         fhs-validator /rootfs
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/cpio.spdx.json
+      name: cpio
+      version: '{{ .cpio_version | replace "_" "." }}'
+      cpes:
+        - 'cpe:2.3:a:gnu:cpio:{{ .cpio_version | replace "_" "." }}:*:*:*:*:*:*:*'
+      licenses:
+        - GPL-3.0-or-later
 finalize:
   - from: /rootfs
     to: /

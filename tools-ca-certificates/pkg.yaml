@@ -14,6 +14,12 @@ steps:
     test:
       - |
         fhs-validator /rootfs
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/ca-certificates.spdx.json
+      name: ca-certificates
+      version: "{{ .ca_certificates_version }}"
+      licenses:
+        - MPL-2.0
 finalize:
 - from: /rootfs
   to: /
