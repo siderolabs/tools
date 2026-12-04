@@ -43,7 +43,7 @@ vars:
   bzip2_sha512: 083f5e675d73f3233c7930ebe20425a533feedeaaa9d8cc86831312a6581cefbe6ed0d08d2fa89be81082f2a5abdabca8b3c080bf97218a1bd59dc118a30b9f3
 
   # renovate: datasource=custom.ca-certificates extractVersion=^/ca/cacert-(?<version>.+)\.pem$ versioning=regex:^(?<major>\d+)-(?<minor>\d+)-(?<patch>\d+)$ depName=ca-certificates
-  ca_certificates_version: "2026-11-05"
+  ca_certificates_version: "2026-12-03"
   ca_certificates_sha256: 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
   ca_certificates_sha512: bc2ee0e972c5ebe9e064f5b85c28445e58192183db4db77316a6d638eed42a4655f861b8ed29e160adcc8d89eb15c962a285bcb1ff002126d67781c16ef43d63
 
@@ -98,7 +98,7 @@ vars:
   findutils_sha512: 1b667c5363b599135ceabab6b4b5388dbee6de4e7fa301f5dfefc854473e442fbfe7dda93a28a70505c026987acd375d13169f76d18da49d29c1fb2e09c83fef
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=westes/flex
-  flex_version: 2.7.14
+  flex_version: 2.7.16
   flex_sha256: 54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc
   flex_sha512: 35013d8d24ce97b0ca6c3ff2f2a65248a7da09e0da98054dd2b7b39112f2732b364c3f8b4169683c3ed16c649dc73beb369e5c9e391b3727511e3e2619c6bcbc
 
@@ -378,7 +378,7 @@ vars:
   util_linux_sha512: 3aea9ebd835b353e0c73356f0e4543ba4c3ad448e4f50a386c35cfaac81cbf45425b1a6c7552ed5673580acf2b58f8af2792f5b3019ffe478edd77c7ebf444dc
 
   # renovate: datasource=github-releases depName=tukaani-project/xz
-  xz_version: v5.8.4
+  xz_version: v5.8.5
   xz_sha256: 4ce24038fd4221e0d13bc1a2de7a4db56e90b92b3bf75321f6c14be73f65de4b
   xz_sha512: 6ade85c1bcff651cdb9543d0b9e7d932c50c9a45e362ada3ef5edf173cd6fb18786f24bc73058db37440f3d92d2178a4e24448f725f4f22146c9a63ed15be432
 
