@@ -23,6 +23,15 @@ steps:
     install:
       - |
         make DESTDIR=/rootfs PREFIX=/usr install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/dtc.spdx.json
+      name: dtc
+      version: "{{ .dtc_version }}"
+      cpes:
+        - cpe:2.3:a:dtc_project:dtc:{{ .dtc_version }}:*:*:*:*:*:*:*
+      licenses:
+        - GPL-2.0-or-later
+        - GPL-2.0-or-later OR BSD-2-Clause
 finalize:
   - from: /rootfs
     to: /

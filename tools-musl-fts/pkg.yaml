@@ -31,6 +31,12 @@ steps:
       - |
         cd build
         make DESTDIR=/rootfs install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/musl-fts.spdx.json
+      name: musl-fts
+      version: '{{ .musl_fts_version | trimPrefix "v" }}'
+      licenses:
+        - BSD-3-Clause
 finalize:
   - from: /rootfs
     to: /

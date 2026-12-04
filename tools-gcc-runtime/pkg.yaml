@@ -7,6 +7,7 @@ steps:
       - |
         mkdir -p /rootfs/usr/lib
         cp -a /usr/lib/libgcc_s.so* /usr/lib/libstdc++.so* /rootfs/usr/lib/
+        install -D -m 0644 /usr/share/spdx/gcc.spdx.json /rootfs/usr/share/spdx/gcc.spdx.json
   - test:
       - |
         test -e /rootfs/usr/lib/libgcc_s.so.1

@@ -22,6 +22,14 @@ steps:
         cd src
         make install PREFIX=/usr LIBSUBDIR=lib DESTDIR=/rootfs
         make install_uapi_headers PREFIX=/usr LIBSUBDIR=lib DESTDIR=/rootfs
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/libbpf.spdx.json
+      name: libbpf
+      version: '{{ .libbpf_version | trimPrefix "v" }}'
+      cpes:
+        - 'cpe:2.3:a:libbpf_project:libbpf:{{ .libbpf_version | trimPrefix "v" }}:*:*:*:*:*:*:*'
+      licenses:
+        - LGPL-2.1-only OR BSD-2-Clause
 finalize:
   - from: /rootfs
     to: /

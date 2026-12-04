@@ -41,6 +41,14 @@ steps:
       - |
         cd build
         make DESTDIR=/rootfs install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/curl.spdx.json
+      name: curl
+      version: '{{ .curl_version | replace "_" "." }}'
+      cpes:
+        - 'cpe:2.3:a:haxx:curl:{{ .curl_version | replace "_" "." }}:*:*:*:*:*:*:*'
+      licenses:
+        - curl
 finalize:
   - from: /rootfs
     to: /

@@ -27,6 +27,14 @@ steps:
         # We do not have multilib, /usr/lib is the library path, prevent overwriting symlinks
         mv /rootfs/usr/lib64/* /rootfs/usr/lib/
         rm -rf /rootfs/usr/lib64
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/libffi.spdx.json
+      name: libffi
+      version: "{{ .libffi_version }}"
+      cpes:
+        - cpe:2.3:a:libffi_project:libffi:{{ .libffi_version }}:*:*:*:*:*:*:*
+      licenses:
+        - MIT
 finalize:
   - from: /rootfs
     to: /

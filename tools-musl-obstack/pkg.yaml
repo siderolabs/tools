@@ -31,6 +31,12 @@ steps:
       - |
         cd build
         make DESTDIR=/rootfs install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/musl-obstack.spdx.json
+      name: musl-obstack
+      version: '{{ .musl_obstack_version | trimPrefix "v" }}'
+      licenses:
+        - LGPL-2.1-or-later
 finalize:
   - from: /rootfs
     to: /

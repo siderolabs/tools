@@ -36,6 +36,15 @@ steps:
     install:
       - |
         make DESTDIR=/rootfs install
+    sbom:
+      outputPath: /rootfs/usr/share/spdx/gnutls.spdx.json
+      name: gnutls
+      version: "{{ .gnutls_version }}"
+      cpes:
+        - cpe:2.3:a:gnu:gnutls:{{ .gnutls_version }}:*:*:*:*:*:*:*
+      licenses:
+        - LGPL-2.1-or-later
+        - GPL-3.0-or-later
 finalize:
   - from: /rootfs
     to: /
