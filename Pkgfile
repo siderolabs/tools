@@ -43,7 +43,7 @@ vars:
   bzip2_sha512: 083f5e675d73f3233c7930ebe20425a533feedeaaa9d8cc86831312a6581cefbe6ed0d08d2fa89be81082f2a5abdabca8b3c080bf97218a1bd59dc118a30b9f3
 
   # renovate: datasource=custom.ca-certificates extractVersion=^/ca/cacert-(?<version>.+)\.pem$ versioning=regex:^(?<major>\d+)-(?<minor>\d+)-(?<patch>\d+)$ depName=ca-certificates
-  ca_certificates_version: "2026-11-05"
+  ca_certificates_version: "2026-12-03"
   ca_certificates_sha256: 427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
   ca_certificates_sha512: bc2ee0e972c5ebe9e064f5b85c28445e58192183db4db77316a6d638eed42a4655f861b8ed29e160adcc8d89eb15c962a285bcb1ff002126d67781c16ef43d63
 
@@ -78,7 +78,7 @@ vars:
   dtc_sha512: 9a2987aab1e3be91b71a72e5aea7a4e3f88e66521e68fea25345f5e1f86189c0ed82668e31d4ce7869cb0e0277289ffa3b62bc2a002f2d18849be84aa4fab757
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=davea42/libdwarf-code
-  dwarfutils_version: 2.3.3
+  dwarfutils_version: 2.3.4
   dwarfutils_sha256: bde13d1c49be6f2467326a6e0b3919247471455d16eefc3c6be26c7d4baca36a
   dwarfutils_sha512: dabe8789840e838910be2e6be435c8536626119880ab12935d213b679ed42cc22d7b59cb9be7e041645e918fccbb52a05d2ca939d84ad777b0ce933cd4b59031
 
@@ -98,7 +98,7 @@ vars:
   findutils_sha512: 1b667c5363b599135ceabab6b4b5388dbee6de4e7fa301f5dfefc854473e442fbfe7dda93a28a70505c026987acd375d13169f76d18da49d29c1fb2e09c83fef
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=westes/flex
-  flex_version: 2.7.14
+  flex_version: 2.7.17
   flex_sha256: 54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc
   flex_sha512: 35013d8d24ce97b0ca6c3ff2f2a65248a7da09e0da98054dd2b7b39112f2732b364c3f8b4169683c3ed16c649dc73beb369e5c9e391b3727511e3e2619c6bcbc
 
@@ -158,7 +158,7 @@ vars:
   libcap_sha512: a156a8708dd59f13400f701f4e1ddc81f915fe4e7b32f93a328f7d6f030b7a004fb985fa9ac60812dfffeb8ad860d2e1f59895485497350250efd9378682626b
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=libffi/libffi
-  libffi_version: 3.8.2
+  libffi_version: 3.8.3
   libffi_sha256: a699fda2b090c4b46cb79cf60c4dacfce480eb05742c0de66acf3af174a47f92
   libffi_sha512: 35e863cb05ee0a36ac8ecaea1754be7931ed41da3b43f1b65e36abc0581de3cd4b0a020b78d20283502acd6d34385584f8bb5d15d94422c2bab444982b957af6
 
@@ -378,7 +378,7 @@ vars:
   util_linux_sha512: 3aea9ebd835b353e0c73356f0e4543ba4c3ad448e4f50a386c35cfaac81cbf45425b1a6c7552ed5673580acf2b58f8af2792f5b3019ffe478edd77c7ebf444dc
 
   # renovate: datasource=github-releases depName=tukaani-project/xz
-  xz_version: v5.8.4
+  xz_version: v5.8.5
   xz_sha256: 4ce24038fd4221e0d13bc1a2de7a4db56e90b92b3bf75321f6c14be73f65de4b
   xz_sha512: 6ade85c1bcff651cdb9543d0b9e7d932c50c9a45e362ada3ef5edf173cd6fb18786f24bc73058db37440f3d92d2178a4e24448f725f4f22146c9a63ed15be432
 
