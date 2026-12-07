@@ -2,6 +2,7 @@ name: dwarfutils
 variant: scratch
 dependencies:
   - stage: base
+  - stage: pkgconf
 steps:
   - sources:
       # https://www.prevanders.net/dwarf.html
