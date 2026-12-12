@@ -63,7 +63,7 @@ vars:
   cpio_sha512: 1e1ca6b3e3e64f206f9d828a152d6b4f8f6974de7a953ff96e02698b1c3c2c777c2111450e6a71c0693e29ca8bc01c3dda9f5e829b8e3221f647414df49dff6a
 
   # renovate: datasource=github-releases extractVersion=^curl-(?<version>.*)$ depName=curl/curl
-  curl_version: 8_23_0
+  curl_version: 8_24_0
   curl_sha256: 8dadd7d2536a314f982ad05a651b713f426bf7d02cc2c76cffb9796f2218e6c5
   curl_sha512: 69cf0feafdc79fbad007cf2fc977b777ce6ccb05d01afd17b5a42f8bedbfcc342fc3a48193faa7f3eafe6800cd7d07948916e8733db1b9de60287ed06219b840
 
@@ -98,7 +98,7 @@ vars:
   findutils_sha512: 1b667c5363b599135ceabab6b4b5388dbee6de4e7fa301f5dfefc854473e442fbfe7dda93a28a70505c026987acd375d13169f76d18da49d29c1fb2e09c83fef
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=westes/flex
-  flex_version: 2.7.17
+  flex_version: 2.7.20
   flex_sha256: 5b3d69694b28bbbe74563a3075fadfceae0c9f8ac2a092b1aaee5a70e067cdcd
   flex_sha512: b95771794817ea6283d265e8f823738622b7b55f27808d0f686e2e19eaa64382f69ce74e8fe523cc70bd1bc3c9a51f2c8fcf79d932963738cfe8ddff6ba1e879
 
@@ -108,7 +108,7 @@ vars:
   gawk_sha512: 2d51e9788d1e39b3b6528a5c15d14282582c6c54bcf2678d0c57936556e65da6eed903bad03c8ddbde33322af5754710ea7dcaaa451a225b6f4271f10fb810ae
 
   # renovate: datasource=git-refs versioning=git depName=https://github.com/sabotage-linux/gettext-tiny.git
-  gettext_tiny_ref: 98787c3bff820bbf13271f2f91d4a26fe80583d3
+  gettext_tiny_ref: f12f3a750e6ddb535a88a7de82de173fc020c703
   gettext_tiny_sha256: 48890087c0b002902a5b0aee8f72009c1eb2087c7683c4e129d406f3da0626c8
   gettext_tiny_sha512: e013b6f703bfcee34efac1092283abd8711d303079122a32fdb7bd5cf757451ea010141f10d65dd6e5f5287719dcddf67cb50d7a84c4ec23c001c767a830d533
 
@@ -279,7 +279,7 @@ vars:
   pyelftools_sha512: 7f4ef37da7fda75125cb95ced2f3084848943592eff7deae7ae917508f1cd5281c96960ee3bbc6e503e71a4e2196622cd68cc67e3df1f4cd99b9b675f14fd58c
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=python/cpython
-  python_version: 3.15.2
+  python_version: 3.15.3
   python_sha256: 8b5536d280142ecf6cdfe15d12a21ba1c65e300bbf7b28a8d0cdb849575797de
   python_sha512: ee1040e04ad163ece3493a698d49c4e899be2ed4360e0409734f4bfbb67afe9e583a69aec4fd1534834eea71f3e601545d22f2be87220b8ba6ca2d8355c2f321
 
