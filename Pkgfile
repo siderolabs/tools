@@ -1,4 +1,4 @@
-# syntax = ghcr.io/siderolabs/bldr:v0.6.5
+# syntax = ghcr.io/siderolabs/bldr:v0.6.6
 
 # Sync bldr image with Makefile
 
@@ -48,9 +48,9 @@ vars:
   ca_certificates_sha512: a7c464e7423c9ed32781b3b9b8e3da0d6241509c4dfa4f3a669758a53c83777a818ef6125d15adf19e1e196b274e6e5fcb97df58ee848173c376eb2f87ccfe13
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=https://gitlab.kitware.com/cmake/cmake.git
-  cmake_version: 4.5.1
-  cmake_sha256: a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e
-  cmake_sha512: f1c1eeece7cad3ac92632460528a0d2fb53e3a4cc2c06dfabe9e237c5e337db637463a3418567f4b0a31278f7a65c3a5f0904e2e181a2b3477205444f59e6ee0
+  cmake_version: 4.5.2
+  cmake_sha256: 643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7
+  cmake_sha512: 8305c9aab06bf00316b94562b623a99dbd81180d001d471a9643c028600e1886128294a6a48f407b87b491a2ff04dfe4338dd3d040d816e5ee8921731947b078
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.savannah.gnu.org/coreutils.git
   coreutils_version: 9.12
@@ -63,9 +63,9 @@ vars:
   cpio_sha512: 1e1ca6b3e3e64f206f9d828a152d6b4f8f6974de7a953ff96e02698b1c3c2c777c2111450e6a71c0693e29ca8bc01c3dda9f5e829b8e3221f647414df49dff6a
 
   # renovate: datasource=github-releases extractVersion=^curl-(?<version>.*)$ depName=curl/curl
-  curl_version: 8_23_0
-  curl_sha256: 8dadd7d2536a314f982ad05a651b713f426bf7d02cc2c76cffb9796f2218e6c5
-  curl_sha512: 69cf0feafdc79fbad007cf2fc977b777ce6ccb05d01afd17b5a42f8bedbfcc342fc3a48193faa7f3eafe6800cd7d07948916e8733db1b9de60287ed06219b840
+  curl_version: 8_24_0
+  curl_sha256: fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174
+  curl_sha512: 531973c6eaaa93bb8951c8f8a9e625eead002f729fa4a9cc6dd1d57f11df1f3c4e9f24d6c494e122a876034248dce4817b67c724ac429b44707225afd30da52c
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.savannah.gnu.org/diffutils.git
   diffutils_version: 3.12
@@ -98,9 +98,9 @@ vars:
   findutils_sha512: 1b667c5363b599135ceabab6b4b5388dbee6de4e7fa301f5dfefc854473e442fbfe7dda93a28a70505c026987acd375d13169f76d18da49d29c1fb2e09c83fef
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=westes/flex
-  flex_version: 2.7.17
-  flex_sha256: 5b3d69694b28bbbe74563a3075fadfceae0c9f8ac2a092b1aaee5a70e067cdcd
-  flex_sha512: b95771794817ea6283d265e8f823738622b7b55f27808d0f686e2e19eaa64382f69ce74e8fe523cc70bd1bc3c9a51f2c8fcf79d932963738cfe8ddff6ba1e879
+  flex_version: 2.7.24
+  flex_sha256: d680ebfea5d955693cc0a61076962cac547403d79c041208677c4a98ffee749b
+  flex_sha512: 6a567857ce75c09232afc89e35d41c3b21fb2b0c88612cc7b6907a604820c24776ecbf1ab4381128ed46f4d640f1ef1a2209fbe362b204ddf6b3a512008ed5e6
 
   # renovate: datasource=git-tags extractVersion=^gawk-(?<version>.*)$ depName=git://git.savannah.gnu.org/gawk.git
   gawk_version: 5.4.2
@@ -108,9 +108,9 @@ vars:
   gawk_sha512: 2d51e9788d1e39b3b6528a5c15d14282582c6c54bcf2678d0c57936556e65da6eed903bad03c8ddbde33322af5754710ea7dcaaa451a225b6f4271f10fb810ae
 
   # renovate: datasource=git-refs versioning=git depName=https://github.com/sabotage-linux/gettext-tiny.git
-  gettext_tiny_ref: 98787c3bff820bbf13271f2f91d4a26fe80583d3
-  gettext_tiny_sha256: 48890087c0b002902a5b0aee8f72009c1eb2087c7683c4e129d406f3da0626c8
-  gettext_tiny_sha512: e013b6f703bfcee34efac1092283abd8711d303079122a32fdb7bd5cf757451ea010141f10d65dd6e5f5287719dcddf67cb50d7a84c4ec23c001c767a830d533
+  gettext_tiny_ref: f12f3a750e6ddb535a88a7de82de173fc020c703
+  gettext_tiny_sha256: 451030da7c13004c4033ef0eb37858763365bcd1c834ca7dc2dcbf072171052e
+  gettext_tiny_sha512: 80443d96ccc974d83db7d687b89a6991945c55b2dc62db4d664a4c8e886cd36a6ce21763de50c24b35fff8f00b9ea7f9cebe240cd85377cfcdc89b364db915bc
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.kernel.org/pub/scm/git/git.git
   git_version: 2.56.1
@@ -188,9 +188,9 @@ vars:
   libuv_sha512: 8f26c14b016368a8e382539026e1fa3cf187a7cc8bd8b50498a9b26003e9da3e48a89f4d2032694e5f152cd4177386e259b85e8280cf814153ab58950d205014
 
   # renovate: datasource=github-releases extractVersion=^llvmorg-(?<version>.*)$ depName=llvm/llvm-project
-  llvm_version: 23.1.7
-  llvm_sha256: dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c
-  llvm_sha512: 5a77bcf1e976c572b9642fe9bbdf723dcef914bdc567947e9ee8e8f2d589bc3e207554e32ee5a5a5b11f20e1dd506428126c2fd6b0832457aea4b7d1ba61687a
+  llvm_version: 23.1.8
+  llvm_sha256: 3c29e3e3f31b01df916fabbbf3590bb1901e6e88f96daa1891f9722a33916433
+  llvm_sha512: 373ab6cede3e9a41aed94eb49fb67ab9baf7d800ef911a78a71e81bad8baffa17f1606f3f7acacf9f2bf3d0a977d04b999530e8124527757e22356953be9ecbe
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.savannah.gnu.org/m4.git
   m4_version: 1.4.21
@@ -249,8 +249,8 @@ vars:
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.kernel.org/pub/scm/devel/pahole/pahole.git
   pahole_version: 1.32
-  pahole_sha256: 75318dea3a2706fce5d2ce53da2247cb1c05c9db43fc9030565d2a09f13390a1
-  pahole_sha512: da6d6005df6b23e3bb6a28369b760fe263d2be8f047f48c78ebd709bbb5db4fa323c81ba3ddb8faf3ea9f8798bae8a881d59d2adfcae2c3df8bdb88ffaeebb5c
+  pahole_sha256: 34314c33a3c86524f2bc0c60b72b94bc4fac4a880648349813282afe6006002b
+  pahole_sha512: 4a76791cb31ed169e87e1b23378c629baed29c656ce691342529b01c7bf84c0cf96480ddbe22036d2f3695a762414c75ff53814702e8b16eb785c60845987b50
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.savannah.gnu.org/patch.git
   patch_version: 2.8.1
@@ -258,9 +258,9 @@ vars:
   patch_sha512: 344cad0f3a19a651c8f0188c89402018c65406b106adecdfec52df4359046ca5d86a70ce8d7943f8c41deed79918291b0a86bfa57dcec2c0aa2b4bbca6edc698
 
   # renovate: datasource=github-releases extractVersion=^pcre2-(?<version>.*)$ depName=PCRE2Project/pcre2
-  pcre2_version: 10.49
-  pcre2_sha256: 53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384
-  pcre2_sha512: eb8351788a479cb24bcc263243d6a00d28cc7285f26901d7f6001826aba7f7171a5bb3e7c944725432df6f303c10a794fd3a398429483bf4c1104df3de159687
+  pcre2_version: 10.50
+  pcre2_sha256: 7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d
+  pcre2_sha512: 7b0d892fa3a8a56a2b2dfb0cb33772d49d8f51ba0f08d522ed2b8e6f01569f3086755088719f533aa48360e42bb583c16a6eee2abc9c7c165a0e25f11905bce5
 
   # perl uses even numbered minor versions for stable releases - https://www.cpan.org/src/README.html
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=Perl/perl5
@@ -279,9 +279,9 @@ vars:
   pyelftools_sha512: 7f4ef37da7fda75125cb95ced2f3084848943592eff7deae7ae917508f1cd5281c96960ee3bbc6e503e71a4e2196622cd68cc67e3df1f4cd99b9b675f14fd58c
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=python/cpython
-  python_version: 3.15.2
-  python_sha256: 8b5536d280142ecf6cdfe15d12a21ba1c65e300bbf7b28a8d0cdb849575797de
-  python_sha512: ee1040e04ad163ece3493a698d49c4e899be2ed4360e0409734f4bfbb67afe9e583a69aec4fd1534834eea71f3e601545d22f2be87220b8ba6ca2d8355c2f321
+  python_version: 3.15.3
+  python_sha256: 56662f9aa410e0477977b21dcda5f81884e5e0083c915e7259d2f4ccde4fb1a8
+  python_sha512: 598fed4b298f2c9858e26f77cd0fa3ec3af513cbeb867c83e5277cb9f8dfb5ac0b118d56c1ecd41a91960daa6dd192f3cff8b14e86e08bb39dd40947d6e5ff5d
 
   # renovate: datasource=github-releases versioning=python depName=pypa/build
   python_build_version: 1.6.1
@@ -314,9 +314,9 @@ vars:
   python_markupsafe_sha512: 15b592495b7bd6b90610fe1f8d21d4fef64e987db98b1962a1fb17470740bafabc71aa1bf68b74f0a4d71df13a6a25a2d82165b488370871a0fc66500f835ef9
 
   # renovate: datasource=github-releases versioning=python depName=yaml/pyyaml
-  python_pyyaml_version: 6.0.4
-  python_pyyaml_sha256: 7e0ed50e671963a9ab3e6134c9b1e808fe50a1ce995e8436c37014e3c970ac92
-  python_pyyaml_sha512: 201f0b4dc59293facd9563ae0d9ceed1d8c379c8b82eb5b2e6109376e5804d18dc0e4b98324b37b28c83959816f2e394f4bd17b73bea4f98f8ac26f056881b89
+  python_pyyaml_version: 6.0.5
+  python_pyyaml_sha256: d065fae6760e6c1207d266b1ae5fc7928d0ccdea567e4d0950386a9fb92c85e3
+  python_pyyaml_sha512: 23b6374cef8e53a308220dc0fda64cb8e35003c90a58fecce7eebd19c68497e87791108a19855a04a6c9a09d369176b0065102b59f04f4074e06b6836bb6eea9
 
   # renovate: datasource=github-releases versioning=python depName=pypa/packaging
   python_packaging_version: 25.0
@@ -334,9 +334,9 @@ vars:
   python_wheel_sha512: 2eb1b9d8f24b9f7221d24a49b54352f001df778172828d7d58626fd5b5463109cef7fbbdc48548c128b8cdf99a4b76a833f4092d758239375ede7285dfa7c701
 
   # renovate: datasource=github-tags depName=rhash/RHash
-  rhash_version: v1.4.6
-  rhash_sha256: 9f6019cfeeae8ace7067ad22da4e4f857bb2cfa6c2deaa2258f55b2227ec937a
-  rhash_sha512: c125b71ec36cce2ec31057239cac8b987555f5e3b152dacb6386b905f8cc4d449c1de5b53e5a5206a2d87975681225c9b54e5826c10ffd91b3440f8595d22b15
+  rhash_version: v1.4.7
+  rhash_sha256: fd0c9a540a542dfbdd3474edc2e15f4f77bc91db778e2581f6a2a80f1f5c82c6
+  rhash_sha512: cfb5fa9ac35b991a3f17c1e45b03509112bd62b243c042d7d8e9f79a3f288ba5a66324335c86e2781ccb0426b31db846ff8f5ac6ad3b0c10c70d03e75ecab00b
 
   # renovate: datasource=github-tags depName=SELinuxProject/selinux
   selinux_version: 3.11
