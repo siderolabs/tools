@@ -53,7 +53,7 @@ vars:
   cmake_sha512: 8305c9aab06bf00316b94562b623a99dbd81180d001d471a9643c028600e1886128294a6a48f407b87b491a2ff04dfe4338dd3d040d816e5ee8921731947b078
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.savannah.gnu.org/coreutils.git
-  coreutils_version: 9.12
+  coreutils_version: 9.13
   coreutils_sha256: a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210
   coreutils_sha512: f25514cf02fd25365252d9a8f6fc5f8ed063fffdcb11c7eff380e3fa632741105d11b45ded332a2af5e913f77a143b68a2bd1fbdca0085e127fb17c80c35279b
 
@@ -98,7 +98,7 @@ vars:
   findutils_sha512: 1b667c5363b599135ceabab6b4b5388dbee6de4e7fa301f5dfefc854473e442fbfe7dda93a28a70505c026987acd375d13169f76d18da49d29c1fb2e09c83fef
 
   # renovate: datasource=github-tags extractVersion=^v(?<version>.*)$ depName=westes/flex
-  flex_version: 2.7.24
+  flex_version: 2.7.26
   flex_sha256: d680ebfea5d955693cc0a61076962cac547403d79c041208677c4a98ffee749b
   flex_sha512: 6a567857ce75c09232afc89e35d41c3b21fb2b0c88612cc7b6907a604820c24776ecbf1ab4381128ed46f4d640f1ef1a2209fbe362b204ddf6b3a512008ed5e6
 
@@ -108,12 +108,12 @@ vars:
   gawk_sha512: 2d51e9788d1e39b3b6528a5c15d14282582c6c54bcf2678d0c57936556e65da6eed903bad03c8ddbde33322af5754710ea7dcaaa451a225b6f4271f10fb810ae
 
   # renovate: datasource=git-refs versioning=git depName=https://github.com/sabotage-linux/gettext-tiny.git
-  gettext_tiny_ref: f12f3a750e6ddb535a88a7de82de173fc020c703
+  gettext_tiny_ref: 5ad32f30dc5a2f9c98ef5de215488d0d7168bb10
   gettext_tiny_sha256: 451030da7c13004c4033ef0eb37858763365bcd1c834ca7dc2dcbf072171052e
   gettext_tiny_sha512: 80443d96ccc974d83db7d687b89a6991945c55b2dc62db4d664a4c8e886cd36a6ce21763de50c24b35fff8f00b9ea7f9cebe240cd85377cfcdc89b364db915bc
 
   # renovate: datasource=git-tags extractVersion=^v(?<version>.*)$ depName=git://git.kernel.org/pub/scm/git/git.git
-  git_version: 2.56.1
+  git_version: 2.98.0
   git_sha256: f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f
   git_sha512: 61b657e0b852f4e0a6a84af77d1e296b60bd6308a75014fc49fc83fda17052143d05bb4bfb521b3aceca7aa32a2f3a98cee6b4852c8dcc7ae481645480671a4c
 
@@ -198,7 +198,7 @@ vars:
   m4_sha512: efe5ec212f6431129a79667f098b2efe2e824122112f73a675deccb9c0d8c9b0bc9e3bf50c9cd5c0b894dc0af1b3f02253e5e67893fb9548a6a9d3bed7c829f7
 
   # renovate: datasource=github-releases depName=mesonbuild/meson
-  meson_version: 1.12.1
+  meson_version: 1.13.1
   meson_sha256: ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743
   meson_sha512: 64c75f9e4165e35059d560c8bb1e13f61893e391396974bf7b8b229491cd712f81e69d8ccabc55e2b49b1268d957ac8d365c258fce3e2c65c7634d140612da02
 
